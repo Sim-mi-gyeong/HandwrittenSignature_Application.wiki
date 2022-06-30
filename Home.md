@@ -6,6 +6,8 @@ Welcome to the HandwrittenSignature_Application wiki!
 
 [서명 저장](https://drive.google.com/file/d/1-6gldW0MBGVEHpKpIP5h1_W1jefax6UT/view?usp=sharing)
 
+[서명 영상](https://drive.google.com/file/d/1-CaTn1nTAtcIjx0Hpgj2uyvvWFP8h0Fk/view?usp=sharing)
+
 ***
 
 ###   [각 파일 및 역할]
