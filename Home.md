@@ -1,5 +1,13 @@
 Welcome to the HandwrittenSignature_Application wiki!
 
+### 시연 영상
+
+[서명 수집 사용 방법](https://drive.google.com/file/d/1-82cTcEN5uWbL43na9Al50JxedXsoVd_/view?usp=sharing)
+
+[서명 저장](https://drive.google.com/file/d/1-6gldW0MBGVEHpKpIP5h1_W1jefax6UT/view?usp=sharing)
+
+***
+
 ###   [각 파일 및 역할]
 - RealSign_ver_Record.java : 실제 서명 등록
 
@@ -14,8 +22,6 @@ Welcome to the HandwrittenSignature_Application wiki!
 
 
 ### [사용 및 접속 방법]
-
-
 
 -  접속 및 사용자 등록 단계
 
